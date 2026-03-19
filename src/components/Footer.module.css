@@ -1,0 +1,23 @@
+.footer {
+  padding: 40px 20px;
+  background: #ffffff;
+  border-top: 1px solid #e5ece8;
+  text-align: center;
+}
+
+.text {
+  font-size: 14px;
+  color: #667085;
+}
+
+.link {
+  color: #00b65d;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.link:hover {
+  text-decoration: underline;
+  color: #00994d;
+}
